@@ -1,0 +1,48 @@
+```json
+{
+  "Interpretation": {
+    "criteria": "Understanding or explaining the meaning of given information or a problem statement",
+    "examples": "1. 'First, I need to understand what the problem is asking.' 2. 'Hmm, let me think about how to approach this.'"
+  },
+  "Calculation": {
+    "criteria": "Performing mathematical operations to compute a value",
+    "examples": "1. 'Let me calculate that: 100 times 0.10 is 10.00 dollars.' 2. '6 times 5 is 30. Then 10^2 is 100. So 30 times 100 is 3000.'"
+  },
+  "Verification": {
+    "criteria": "Checking the correctness of a previous step or result",
+    "examples": "1. 'Wait, let me double-check to make sure I didn't make a mistake.' 2. 'Let me verify that again to be sure.'"
+  },
+  "Comparison": {
+    "criteria": "Evaluating different options or values against each other",
+    "examples": "1. 'Looking at the options given: 5, 6, 8, 42. So 6 is an option.' 2. 'Comparing both lists, the common times are: 6:00 a.m., 7:15 a.m., 8:30 a.m., etc.'"
+  },
+  "Estimation": {
+    "criteria": "Approximating a value or result without exact calculation",
+    "examples": "1. 'Alternatively, maybe I can estimate first to see which of the answer choices make sense.' 2. 'Rounding 390 to 400, that's a difference of +10.'"
+  },
+  "Substitution": {
+    "criteria": "Replacing variables with specific values to test or solve equations",
+    "examples": "1. 'Substituting x with 4: 4*(4) + 9.' 2. 'If y is 7.4, then the right side is -2.3 * 7.4.'"
+  },
+  "Simplification": {
+    "criteria": "Reducing expressions or fractions to their simplest form",
+    "examples": "1. 'Dividing numerator and denominator by 2: 24 ÷ 8 = 3, 64 ÷ 8 = 8.' 2. 'Simplifying the left side, -26 and +26 cancel each other out, leaving just v.'"
+  },
+  "Equation Solving": {
+    "criteria": "Manipulating equations to find the value of unknown variables",
+    "examples": "1. 'To solve for p, I should get p by itself on one side of the equation.' 2. 'So, to find h, I need to divide both sides of the equation by 5.50.'"
+  },
+  "Logical Deduction": {
+    "criteria": "Drawing conclusions based on given premises or rules",
+    "examples": "1. 'Therefore, the correct answer should be 6 subjects.' 2. 'So the answer should be 120, which is option C.'"
+  },
+  "Pattern Recognition": {
+    "criteria": "Identifying sequences or regularities in numbers or operations",
+    "examples": "1. 'So the sequence is 28, 42, 56, 70, 84, 98, 112, etc.' 2. 'Hmm, so first, I need to figure out what the rule for the original pattern is.'"
+  },
+  "Unit Conversion": {
+    "criteria": "Changing measurements from one unit to another",
+    "examples": "1. 'A kilometer is 1000 meters, so 2 km would be 2000 meters.' 2. 'Since 1 pint equals 2 cups, then 3 pints would be 6 cups.'"
+  }
+}
+```

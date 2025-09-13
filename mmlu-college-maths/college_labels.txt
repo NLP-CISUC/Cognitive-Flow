@@ -1,0 +1,60 @@
+```json
+{
+  "Interpretation": {
+    "criteria": "Understanding or explaining the meaning of a given concept or statement",
+    "examples": "1. 'Given that, and to stick strictly to the mathematical truth, the answer is both 4 and 12.' 2. 'The problem says: \"The region bounded by the x-axis and the function f(x) = x/(1 + x³) is rotated about the x-axis. What is the volume of the solid generated?\""
+  },
+  "Conclusion": {
+    "criteria": "Drawing a final inference or decision based on previous reasoning steps",
+    "examples": "1. 'Therefore, the answer is both 4 and 12.' 2. 'Therefore, the answer should be 3.'"
+  },
+  "Arithmetic Operation": {
+    "criteria": "Performing basic mathematical operations such as addition, subtraction, multiplication, or division",
+    "examples": "1. 'C(25, 3) = 25 * 24 * 23 / (3 * 2 * 1) = (25 * 24 * 23) / 6.' 2. '600*23=13,800, divided by 6 is 2,300.'"
+  },
+  "Algebraic Manipulation": {
+    "criteria": "Rearranging or simplifying algebraic expressions or equations",
+    "examples": "1. 'x dy/dx + y = x e^x. Then divide by x: dy/dx + (1/x) y = e^x.' 2. 'Bring all terms to the left: x² + y² - 6 sqrt(x² + y²) + 8 = 0.'"
+  },
+  "Verification": {
+    "criteria": "Checking the correctness of a previous step or result",
+    "examples": "1. 'Let me verify this matrix with the given transformations to make sure we didn't make a mistake.' 2. 'Wait, but let me double-check. Let me think of an example.'"
+  },
+  "Substitution": {
+    "criteria": "Replacing variables or expressions with other variables or expressions to simplify or solve",
+    "examples": "1. 'Let u = 1 + x³ => du = 3x² dx => x² dx = du/3.' 2. 'Substitute y = -x² into the second equation.'"
+  },
+  "Integration": {
+    "criteria": "Calculating the integral of a function",
+    "examples": "1. '∫y² dy = y³/3.' 2. '∫₀^∞ x²/(1 + x³)^2 dx = ∫₀^∞ (1/(1 + t)^2) * (dt/3) = (1/3) ∫₀^∞ 1/(1 + t)^2 dt.'"
+  },
+  "Differentiation": {
+    "criteria": "Calculating the derivative of a function",
+    "examples": "1. 'The derivative of x^2 with respect to t is 2x dx/dt.' 2. 'f'(x) = e^x - c.'"
+  },
+  "Critical Point Analysis": {
+    "criteria": "Identifying and analyzing critical points of a function",
+    "examples": "1. 'Set the derivative equal to zero for critical points.' 2. 'Therefore, the function has a maximum at x=(1/2)^(1/3).'"
+  },
+  "Logical Deduction": {
+    "criteria": "Drawing conclusions based on logical reasoning from given premises",
+    "examples": "1. 'Since the number of trailing zeros in k! is given by the formula...' 2. 'Therefore, the answer is the first option: \"Every compact space is complete\".'"
+  },
+  "Counterexample": {
+    "criteria": "Providing an example that disproves a statement or hypothesis",
+    "examples": "1. 'Wait, here's a possible counterexample. Let’s consider f(x) = x^2 sin(1/x) for x ≠ 0, f(0) = 0.' 2. 'For example, take V = R², and P is the projection onto the x-axis.'"
+  },
+  "Parametrization": {
+    "criteria": "Expressing variables in terms of parameters",
+    "examples": "1. 'Let’s set one point at (1,0) for simplicity. Then the other point can be at (cosθ, sinθ).' 2. 'Let me set t = sin x + cos x and s = sin x - cos x.'"
+  },
+  "Graph Theory": {
+    "criteria": "Applying concepts from graph theory such as vertices, edges, and degrees",
+    "examples": "1. 'For 10 vertices, the number of edges should be 10*9/2.' 2. 'The chromatic number is the same as that of the undirected graph where each node has degree at most 6.'"
+  },
+  "Probability Calculation": {
+    "criteria": "Computing probabilities of events",
+    "examples": "1. 'The probability we want is 1 - 49/64 = 15/64.' 2. 'The probability of rolling a 5, which is an odd number, is 1/9.'"
+  }
+}
+```

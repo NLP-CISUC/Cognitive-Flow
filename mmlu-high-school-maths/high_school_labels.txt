@@ -1,0 +1,52 @@
+```json
+{
+  "Interpretation": {
+    "criteria": "Understanding or explaining the meaning of given information or problem statement",
+    "examples": "1. 'First, let me parse the question. We need to find all u where neither 2u nor -20u is less than -1.' 2. 'First, let me make sure I understand the problem correctly. The first term is 1. Then each next term is the sum of all the previous terms.'"
+  },
+  "Calculation": {
+    "criteria": "Performing arithmetic or algebraic operations to compute a value",
+    "examples": "1. 'First, 18 * 34 is 18 * 30 is 540, and 18 * 4 is 72, so total is 540 + 72 = 612.' 2. 'Compute 725 +727 =1452'"
+  },
+  "Verification": {
+    "criteria": "Checking the correctness of a previous step or result",
+    "examples": "1. 'Wait, but let me check my steps again to make sure I didn't make a mistake.' 2. 'But let me verify each step again to be sure I didn't make a mistake.'"
+  },
+  "Conclusion": {
+    "criteria": "Drawing a final answer or summarizing the result of reasoning",
+    "examples": "1. 'Therefore, the answer is 17.' 2. 'So, the answer should be 3, which is one of the choices given.'"
+  },
+  "Hypothesis": {
+    "criteria": "Proposing a possible solution or approach to test",
+    "examples": "1. 'Alternatively, maybe the side length isn't just from the diagonal. Let me think.' 2. 'Alternatively, perhaps the correct formula is that if L < 2π/n, then the probability is n*(L/(2π))^{n-1}.'"
+  },
+  "Decomposition": {
+    "criteria": "Breaking down a complex problem into smaller, more manageable parts",
+    "examples": "1. 'Let's break this down step by step. The meteorologist says there's a 30% probability of rain and no sun.' 2. 'First, the total number of integers in the set is 100. So, the denominator of our probability fraction will be 100.'"
+  },
+  "Substitution": {
+    "criteria": "Replacing variables or expressions with equivalent values to simplify the problem",
+    "examples": "1. 'If f(2x) = x + 5, then let's let y = 2x. That way, the input to the function f is y, which is 2x.' 2. 'Let me denote x = ln a and y = ln c. Then:'"
+  },
+  "Simplification": {
+    "criteria": "Reducing expressions or equations to a simpler form",
+    "examples": "1. 'Simplify the numerator: 16*(1/256) -16*(1/16) -1/4 +2' 2. 'Factor out 9 from both terms: 36 - 9x² = 9(4 - x²)'"
+  },
+  "Comparison": {
+    "criteria": "Evaluating different options or approaches against each other",
+    "examples": "1. 'Looking at the answer choices, one of them is 12/7, which is option C. So, the answer should be 12/7.' 2. 'But the options given are 35, 36, 37, 38. So 37 is one of the options.'"
+  },
+  "Logical Deduction": {
+    "criteria": "Applying logical rules or principles to derive conclusions from premises",
+    "examples": "1. 'Since the pairs can be arranged in any order in the first half, but since the palindrome is determined by the multiset of pairs, the number of distinct palindromes would be the product of the number of ways to choose each pair.' 2. 'Therefore, if we can factor 1001 into three integers, each of which is the sum of a pair of opposite faces, then the sum of all the numbers on the faces would be (a + b) + (c + d) + (e + f).'"
+  },
+  "Pattern Recognition": {
+    "criteria": "Identifying recurring structures or sequences in the problem",
+    "examples": "1. '1, 1, 2, 4, 8... That's like doubling each time after the first term.' 2. 'The terms are 9, -3, 1. Each term is multiplied by -1/3 to get the next term.'"
+  },
+  "Error Identification": {
+    "criteria": "Recognizing and addressing mistakes in reasoning or calculation",
+    "examples": "1. 'Wait, but according to our analysis, the only possible values of d are 15 and 45, leading to b = 165 and b = 1485. But 1485 isn't among the options, so the only possible answer is 165.' 2. 'But this is incorrect. However, if someone did this, then the interval would be u ≥-1/2 and u≥1/20 ⇒ u ≥1/20.'"
+  }
+}
+```
